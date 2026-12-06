@@ -6,14 +6,17 @@ import {
 import { UseHistoryIDComponent } from "../../../HistoryProvider";
 import { useChildInfo } from "../../HomePage/ChildPage/ChildInfoProvider";
 
-// import { convertAgeToAppropriateAgeType } from "../../HomePage/TimeInfo/TimeConversion";
+
+
 import { UseTimeInfo } from "../../HomePage/TimeInfo/TimeInfoProvider";
 
 import { UseAuthProviderContext } from "../LandingPage/authProvider";
 import { useActiveComponent } from "./ActiveComponentProvider";
 import "./Header.css";
-
+import { useNavigate } from "react-router-dom";
 export const Header = () => {
+const navigate= useNavigate();
+
   const {
     activeHomePageComponent,
     setActiveHomePageComponent,
@@ -129,6 +132,8 @@ export const Header = () => {
                     setIsSubmitted(false);
                     setDate("");
                     setTime("");
+                  }else{
+                    navigate("/")
                   }
                 }}
               >
@@ -172,6 +177,7 @@ export const Header = () => {
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/howTo")
                   setActiveMainComponent("howTo");
                   setActiveMainComponentInLocalStorage("howTo");
                   setIsSubmitted(false);
@@ -208,6 +214,7 @@ export const Header = () => {
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/")
                   localStorage.clear();
                   setUser(null);
                   setProfileChildren([]);
@@ -232,6 +239,7 @@ export const Header = () => {
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/")
                   setActiveMainComponent("landingPage");
                   setIsSubmitted(false);
                 }}
@@ -241,6 +249,7 @@ export const Header = () => {
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/howTo")
                   setActiveMainComponent("howTo");
                   setActiveMainComponentInLocalStorage("howTo");
                   setIsSubmitted(false);
@@ -253,8 +262,9 @@ export const Header = () => {
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/signUp")
                   setIsSubmitted(false);
-                  setActiveMainComponent("signUp");
+                  // setActiveMainComponent("signUp");
                 }}
               >
                 Sign Up
@@ -269,6 +279,7 @@ export const Header = () => {
               <div
                 className={` LandingPageLink `}
                 onClick={() => {
+                  navigate("/")
                   setIsSubmitted(false);
                   setActiveMainComponent("landingPage");
                   setActiveMainComponentInLocalStorage("landingPage");
@@ -290,7 +301,8 @@ export const Header = () => {
                 className={` LandingPageLink `}
                 onClick={() => {
                   setIsSubmitted(false);
-                  setActiveMainComponent("signUp");
+                  // setActiveMainComponent("signUp"); 
+                  navigate("/signUp")
                   setActiveMainComponentInLocalStorage("signUp");
                 }}
               >

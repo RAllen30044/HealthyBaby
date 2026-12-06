@@ -1,13 +1,20 @@
 // import { useEffect, useState } from "react";
 
 import "./responsive.css";
-import { HealthyBabySite } from "./assets/HealthyBabySite/HealthyBabySite";
+
 
 import { TimeInfoProvider } from "./assets/HomePage/TimeInfo/TimeInfoProvider";
 import { AuthProvider } from "./assets/HealthyBabySite/LandingPage/authProvider";
 import { ChildInfoProvider } from "./assets/HomePage/ChildPage/ChildInfoProvider";
 import { HistoryIDComponentProvider } from "./HistoryProvider";
 import { ActiveComponentProvider } from "./assets/HealthyBabySite/Header/ActiveComponentProvider";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { HowToPage } from "./assets/HealthyBabySite/HowToPage/HowToPage";
+import { LandingPage } from "./assets/HealthyBabySite/LandingPage/LandingPage";
+import { SignUpPage } from "./assets/HealthyBabySite/ProfilePage/SignUpPage";
+
+import { HomePage } from "./assets/HomePage/HomePage";
+
 
 function App() {
   return (
@@ -17,7 +24,18 @@ function App() {
           <ActiveComponentProvider>
             <ChildInfoProvider>
               <TimeInfoProvider>
-                <HealthyBabySite />
+                
+                <BrowserRouter>
+                  <Routes>
+                    <Route path="/" element={<LandingPage />} />
+                    <Route path="/howTo" element={<HowToPage />} />
+                    <Route path="/signUp" element={<SignUpPage />} />
+                    <Route path="/home" element={<HomePage />} />
+                  </Routes>
+                </BrowserRouter>
+              
+                {/* <RouterProvider router={router} /> */}
+                {/* <HealthyBabySite /> */}
               </TimeInfoProvider>
             </ChildInfoProvider>
           </ActiveComponentProvider>{" "}

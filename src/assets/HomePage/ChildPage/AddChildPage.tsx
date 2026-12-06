@@ -21,6 +21,7 @@ import "./ChildPage.css";
 import { useState } from "react";
 import { UseAuthProviderContext } from "../../HealthyBabySite/LandingPage/authProvider";
 
+
 type Gender = "Male" | "Female";
 
 export const AddChildPage = () => {
@@ -55,6 +56,7 @@ export const AddChildPage = () => {
     isSubmitted && isEntryNotANumber(headSize);
   return (
     <>
+    {/* <Header/> */}
       <div className="childPage">
         <h1>Add Child </h1>
         <div className="childPageInfo">

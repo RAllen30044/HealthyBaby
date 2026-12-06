@@ -19,6 +19,7 @@ import { useActiveComponent } from "../Header/ActiveComponentProvider";
 import { ErrorMessage } from "../../../ErrorMessage";
 import { UseHistoryIDComponent } from "../../../HistoryProvider";
 import { ProfileEmailTypes, ProfileUsernameTypes } from "../../../../Types";
+import { Header } from "../Header/Header";
 
 // import { ProfileInfoTypes } from "../../../Types";
 
@@ -56,13 +57,13 @@ export const SignUpPage = () => {
   };
   const doesUsernameExist = () => {
     return userNames.some(
-      (exitingUsername) => exitingUsername.username === username.toLowerCase()
+      (exitingUsername) => exitingUsername.username === username.toLowerCase(),
     );
   };
 
   const doesEmailExist = () => {
     return userEmails.some(
-      (exitingEmail) => exitingEmail.email === email.toLowerCase()
+      (exitingEmail) => exitingEmail.email === email.toLowerCase(),
     );
   };
 
@@ -78,6 +79,7 @@ export const SignUpPage = () => {
   return (
     <>
       <div className="profilePage">
+        <Header />
         <h1>Create Profile</h1>
         <div className="profile">
           <form
@@ -106,7 +108,7 @@ export const SignUpPage = () => {
                   caregiver: caregiver,
                   email: email.toLowerCase(),
                 },
-                profilesUrl
+                profilesUrl,
               )
                 .then((response) => {
                   if (!response.ok) {

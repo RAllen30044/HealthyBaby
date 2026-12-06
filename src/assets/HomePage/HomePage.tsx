@@ -8,6 +8,7 @@ import { useActiveComponent } from "../HealthyBabySite/Header/ActiveComponentPro
 import { setActiveHomePageComponentInLocalStorage } from "../../ErrorHandling";
 
 import { UseTimeInfo } from "./TimeInfo/TimeInfoProvider";
+import { Header } from "../HealthyBabySite/Header/Header";
 
 export const HomePage = () => {
   const { activeHomePageComponent, setActiveHomePageComponent } =
@@ -15,6 +16,7 @@ export const HomePage = () => {
   const { setIsSubmitted } = UseTimeInfo();
   return (
     <>
+    <Header/>
       <div className={`tabs `}>
         <div className="tabContainer">
           <div

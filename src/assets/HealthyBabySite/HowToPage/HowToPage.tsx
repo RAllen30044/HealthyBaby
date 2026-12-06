@@ -1,8 +1,10 @@
+import { Header } from "../Header/Header";
 import "./HowToPage.css";
 
 export const HowToPage = () => {
   return (
     <>
+      <Header />
       <h1>How To Use</h1>
       <div className="aboutContainer">
         <div className="AboutTheSite">
@@ -29,7 +31,6 @@ export const HowToPage = () => {
             your experience using the website.
           </p>
           <ol>
-      
             <p>
               <li>
                 After you sign up to this site, You must add a child to your
@@ -78,8 +79,8 @@ export const HowToPage = () => {
             stripes in the top right corner to see the drop down menu. To Add a
             child you can link that is shown with this same drop down menu. In
             mobile use the categories will be tabs that you can select. While
-            the Home, About Us, Edit Profile, Add Child and Log Out will be in the
-            dropdown menu.
+            the Home, About Us, Edit Profile, Add Child and Log Out will be in
+            the dropdown menu.
           </p>
           <ol className="categoriesList">
             <li>
@@ -161,7 +162,8 @@ export const HowToPage = () => {
         </div>
         <div className="closing">
           <p>
-            I hope you enjoy our site and thank you for visiting Kiddo Kronicles 😇
+            I hope you enjoy our site and thank you for visiting Kiddo Kronicles
+            😇
           </p>
         </div>
       </div>

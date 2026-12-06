@@ -35,6 +35,7 @@ import {
   getProfilesFirstChild,
 } from "../../../../callApis";
 import toast from "react-hot-toast";
+import { Header } from "../Header/Header";
 
 const icons = [
   faPoo,
@@ -48,6 +49,7 @@ const icons = [
   faBed,
   faDisease,
 ];
+import { useNavigate } from "react-router-dom";
 
 export const LandingPage = () => {
   const [passwordInput, setPasswordInput] = useState("");
@@ -98,8 +100,11 @@ export const LandingPage = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [loadIndex]);
 
+const navigate = useNavigate();
+
   return (
     <>
+    <Header/>
       <div className={`landingPage `}>
         <h1> Kiddo Kronicles</h1>
       </div>
@@ -116,13 +121,16 @@ export const LandingPage = () => {
         </ul>
       </div>
 
-      <div className="authentication">
+      <div className="authentication"> 
+         
+
         <div className="card">
+         
           <form
             method="post"
             onSubmit={async (e) => {
               e.preventDefault();
-              // isUserValid(userNameInput, passwordInput);
+           
 
               const authorize = await authorization(
                 userNameInput.toLowerCase().trimEnd(),
@@ -162,6 +170,7 @@ export const LandingPage = () => {
                 setUserNameInput("");
                 setPasswordInput("");
               }
+              navigate("/home")
               setActiveMainComponentInLocalStorage("home");
               setActiveMainComponent("home");
               setActiveHomePageComponentInLocalStorage("feeding");

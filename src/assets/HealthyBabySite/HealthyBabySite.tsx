@@ -21,6 +21,7 @@ export const HealthyBabySite = () => {
   } = useChildInfo();
   return (
     <>
+    <Header/>
       <div
         className="wholePage"
         onClick={() => {
@@ -34,7 +35,6 @@ export const HealthyBabySite = () => {
           }
         }}
       >
-        <Header />
         <main>
           {activeMainComponent === "landingPage" ? <LandingPage /> : ""}
           {activeMainComponent === "home" ? <HomePage /> : ""}
@@ -45,7 +45,6 @@ export const HealthyBabySite = () => {
           {activeMainComponent === "howTo" ? <HowToPage /> : ""}
           {activeMainComponent === "signUp" ? <SignUpPage /> : ""}
         </main>
-        
       </div>
     </>
   );
