@@ -14,6 +14,8 @@ import { LandingPage } from "./assets/HealthyBabySite/LandingPage/LandingPage";
 import { SignUpPage } from "./assets/HealthyBabySite/ProfilePage/SignUpPage";
 
 import { HomePage } from "./assets/HomePage/HomePage";
+import { AddChildPage } from "./assets/HomePage/ChildPage/AddChildPage";
+import { EditProfilePage } from "./assets/HealthyBabySite/ProfilePage/EditProfilePage";
 
 
 function App() {
@@ -31,6 +33,8 @@ function App() {
                     <Route path="/howTo" element={<HowToPage />} />
                     <Route path="/signUp" element={<SignUpPage />} />
                     <Route path="/home" element={<HomePage />} />
+                    <Route path="/addChild" element={<AddChildPage />} />
+                    <Route path="/editProfile" element={<EditProfilePage />} />
                   </Routes>
                 </BrowserRouter>
               
