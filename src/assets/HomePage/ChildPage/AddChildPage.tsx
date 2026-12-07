@@ -20,6 +20,7 @@ import { UseTimeInfo } from "../TimeInfo/TimeInfoProvider";
 import "./ChildPage.css";
 import { useState } from "react";
 import { UseAuthProviderContext } from "../../HealthyBabySite/LandingPage/authProvider";
+import { Header } from "../../HealthyBabySite/Header/Header";
 
 
 type Gender = "Male" | "Female";
