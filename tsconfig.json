@@ -7,7 +7,7 @@
       "DOM",
       "DOM.Iterable"
     ],
-    "module": "node20",
+    "module": "node16",
     "skipLibCheck": true,
     /* Bundler mode */
     "moduleResolution": "node16",
