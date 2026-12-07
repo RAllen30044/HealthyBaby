@@ -125,6 +125,7 @@ const navigate= useNavigate();
                 className={`logoActionContainer`}
                 onClick={() => {
                   if (profileChildren.length > 0) {
+                    navigate("/home")
                     setActiveHomePageComponent("feeding");
                     setActiveHomePageComponentInLocalStorage("feeding");
                     setActiveMainComponent("home");
@@ -165,6 +166,7 @@ const navigate= useNavigate();
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/home")
                   setActiveMainComponent("home");
                   setActiveMainComponentInLocalStorage("home");
                   setActiveHomePageComponent("feeding");
@@ -190,6 +192,7 @@ const navigate= useNavigate();
               <div
                 className={`pageLink `}
                 onClick={() => {
+                  navigate("/addChild")
                   setIsSubmitted(false);
                   setActiveMainComponent("addChild");
                   setActiveMainComponentInLocalStorage("addChild");
@@ -202,6 +205,7 @@ const navigate= useNavigate();
               <div
                 className={` pageLink `}
                 onClick={() => {
+                  navigate("/editProfile")
                   setActiveMainComponent("editProfile");
                   setActiveMainComponentInLocalStorage("editProfile");
                   setIsSubmitted(false);
@@ -290,6 +294,7 @@ const navigate= useNavigate();
               <div
                 className={` LandingPageLink `}
                 onClick={() => {
+                  navigate("/howTo")
                   setIsSubmitted(false);
                   setActiveMainComponent("howTo");
                   setActiveMainComponentInLocalStorage("howTo");
@@ -427,6 +432,7 @@ const navigate= useNavigate();
                     if (profileChildren.length === 0) {
                       return;
                     }
+                    navigate("/home")
                     setIsSubmitted(false);
                     setActiveHomePageComponent("feeding");
                     setActiveHomePageComponentInLocalStorage("feeding");
@@ -482,6 +488,7 @@ const navigate= useNavigate();
                       activeMainComponent === "home" ? "selected" : ""
                     } `}
                     onClick={() => {
+                      navigate("/home")
                       setIsSubmitted(false);
                       setActiveMainComponent("home");
                       setActiveMainComponentInLocalStorage("home");
@@ -501,6 +508,7 @@ const navigate= useNavigate();
                       activeMainComponent === "howTo" ? "selected" : ""
                     }`}
                     onClick={() => {
+                      navigate("/howTo")
                       setIsSubmitted(false);
                       setActiveMainComponent("howTo");
                       setActiveMainComponentInLocalStorage("howTo");
@@ -518,6 +526,7 @@ const navigate= useNavigate();
                       activeMainComponent === "editProfile" ? "selected" : ""
                     }`}
                     onClick={() => {
+                      navigate("/editProfile")
                       setIsSubmitted(false);
                       setActiveMainComponent("editProfile");
                       setActiveMainComponentInLocalStorage("editProfile");
@@ -535,6 +544,7 @@ const navigate= useNavigate();
                       activeMainComponent === "addChild" ? "selected" : ""
                     }`}
                     onClick={() => {
+                      navigate("/addChild")
                       setEditor("not present");
                       setIsSubmitted(false);
                       setActiveMainComponent("addChild");
@@ -552,6 +562,7 @@ const navigate= useNavigate();
                     className={` mobileLink `}
                     onClick={() => {
                       localStorage.clear();
+                      navigate("/")
                       setIsSubmitted(false);
                       setUser(null);
                       setProfileChildren([]);
@@ -577,6 +588,7 @@ const navigate= useNavigate();
               <div
                 className={`logIn mobileLandingLink`}
                 onClick={() => {
+                  navigate("/")
                   setIsSubmitted(false);
                   setActiveMainComponent("landingPage");
                   setActiveMainComponentInLocalStorage("landingPage");
@@ -588,6 +600,7 @@ const navigate= useNavigate();
                 className={` about mobileLandingLink  `}
                 onClick={() => {
                   setIsSubmitted(false);
+                  navigate("/howTo")
                   setActiveMainComponent("howTo");
                   setActiveMainComponentInLocalStorage("howTo");
                   setDate("");
@@ -602,6 +615,7 @@ const navigate= useNavigate();
               <div
                 className={`signUp mobileLandingLink `}
                 onClick={() => {
+                  navigate("/signUp")
                   setIsSubmitted(false);
                   setActiveMainComponent("signUp");
                   setActiveMainComponentInLocalStorage("signUp");
