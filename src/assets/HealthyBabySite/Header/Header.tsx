@@ -350,6 +350,7 @@ const navigate= useNavigate();
                     }`}
                     onClick={() => {
                       setIsSubmitted(false);
+                      navigate("/home")
                       setActiveMainComponent("home");
                       setActiveMainComponentInLocalStorage("home");
                       setActiveHomePageComponent("feeding");
@@ -368,6 +369,7 @@ const navigate= useNavigate();
                     }`}
                     onClick={() => {
                       setIsSubmitted(false);
+                      navigate("/home")
                       setActiveMainComponent("home");
                       setActiveMainComponentInLocalStorage("home");
                       setActiveHomePageComponent("diaper");
@@ -386,6 +388,7 @@ const navigate= useNavigate();
                     }`}
                     onClick={() => {
                       setIsSubmitted(false);
+                      navigate("/home")
                       setActiveMainComponent("home");
                       setActiveMainComponentInLocalStorage("home");
                       setActiveHomePageComponent("napping");
@@ -404,6 +407,7 @@ const navigate= useNavigate();
                     }`}
                     onClick={() => {
                       setIsSubmitted(false);
+                      navigate("/home")
                       setActiveMainComponent("home");
                       setActiveMainComponentInLocalStorage("home");
                       setActiveHomePageComponent("illness");
