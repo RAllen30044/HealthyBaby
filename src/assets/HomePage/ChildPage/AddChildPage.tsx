@@ -56,7 +56,7 @@ export const AddChildPage = () => {
     isSubmitted && isEntryNotANumber(headSize);
   return (
     <>
-    {/* <Header/> */}
+    <Header/>
       <div className="childPage">
         <h1>Add Child </h1>
         <div className="childPageInfo">
