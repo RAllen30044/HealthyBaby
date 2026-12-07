@@ -19,6 +19,7 @@ import { useActiveComponent } from "../Header/ActiveComponentProvider";
 import { ErrorMessage } from "../../../ErrorMessage";
 import { UseHistoryIDComponent } from "../../../HistoryProvider";
 import { ProfileInfoTypes } from "../../../../Types";
+import { Header } from "../Header/Header";
 
 export const EditProfilePage = () => {
   const { setPassword, password } = UseAuthProviderContext();
@@ -73,6 +74,7 @@ export const EditProfilePage = () => {
     isSubmitted && !isEmailValid(newEmail);
   return (
     <>
+    <Header/>
       <div className="profilePage">
         <h1>Edit Profile</h1>
         <div className="profile">
